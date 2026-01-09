@@ -109,13 +109,43 @@ def _clear_answer_widgets():
 
 # Utility: robust JSON extractor for model output
 def _extract_json(text: str):
+    """Best-effort JSON extractor that tolerates code fences and minor trailing commas.
+    Returns a Python object or raises on failure.
+    """
+    # 1) If wrapped in ```json ... ``` or ``` ... ``` take the inner content
+    fence = re.search(r"```(?:json)?\s*([\s\S]*?)```", text, re.IGNORECASE)
+    if fence:
+        text = fence.group(1).strip()
+
+    # 2) Normalize smart quotes to straight quotes
+    text = text.replace("\u201c", '"').replace("\u201d", '"').replace("\u2019", "'")
+
+    def _loads_try(s: str):
+        return json.loads(s)
+
+    # 3) First attempt: raw
     try:
-        return json.loads(text)
+        return _loads_try(text)
     except Exception:
-        m = re.search(r"(\{[\s\S]*\})", text)
-        if m:
-            return json.loads(m.group(1))
-        raise
+        pass
+
+    # 4) Try to extract the largest {...} block
+    m = re.search(r"\{[\s\S]*\}", text)
+    if m:
+        candidate = m.group(0)
+        # Remove trailing commas before closing braces/brackets
+        candidate = re.sub(r",\s*(\})", r"\1", candidate)
+        candidate = re.sub(r",\s*(\])", r"\1", candidate)
+        # Try again
+        try:
+            return _loads_try(candidate)
+        except Exception:
+            # As a last resort, replace single quotes with double quotes where appropriate
+            candidate2 = re.sub(r"'([^']*)'", lambda m: '"' + m.group(1).replace('"','\\"') + '"', candidate)
+            return _loads_try(candidate2)
+    # If nothing matched, raise a clear error
+    snippet = text if len(text) <= 500 else text[:500] + "..."
+    raise ValueError(f"Could not parse JSON from model output. Snippet: {snippet}")
 
 # ---------- Controls ----------
 col1, col2 = st.columns(2)
@@ -154,9 +184,26 @@ if st.session_state.started and st.session_state.start_time:
     remaining = max(0, total_minutes * 60 - int(elapsed))
     mins = remaining // 60
     secs = remaining % 60
-    st.info(f"⏱️ Time remaining: {int(mins):02d}:{int(secs):02d} (elapsed {int(elapsed)}s)")
+    st.info(f"⏱️ Time remaining: {int(mins):02d}:{int(secs):02d}")
     if remaining <= 0:
         st.warning("Time is up! Interview will end and your answers will be reviewed.")
+        # Auto-submit current question with any typed answer
+        try:
+            if st.session_state.get("current_q") is not None:
+                current_idx = st.session_state.question_index
+                current_answer = st.session_state.get(f"answer_{current_idx}", "") or ""
+                now = time.time()
+                st.session_state.qa.append({
+                    "question": st.session_state.current_q.get("question", ""),
+                    "answer": current_answer.strip(),
+                    "q_time": st.session_state.q_generated_time,
+                    "a_time": now,
+                    "difficulty": st.session_state.current_q.get("difficulty", "medium")
+                })
+                st.session_state.question_index += 1
+                st.session_state.current_q = None
+        except Exception:
+            pass
         st.session_state.interview_ended = True
         st.session_state.started = False
         st.rerun()
@@ -164,21 +211,37 @@ else:
     st.write("Interview not running. Click **Start Interview** to begin.")
 
 # ---------- Function to ask next question ----------
-def generate_question(subject: str, previous_qa: List[Dict], style: str, api_key: str) -> Dict:
+def generate_question(
+    subject: str,
+    previous_qa: List[Dict],
+    style: str,
+    api_key: str,
+    temperature: float = 1.0,
+) -> Dict:
     """
     Ask Gemini to generate one interview question adapted to the subject and previous answers.
     Return a dict: {"question": str, "difficulty": "easy|medium|hard"}
     """
+    # Build a short list of previous questions to avoid duplicates
+    prev_questions = [
+        (item.get("question", "") or "").strip()
+        for item in previous_qa
+        if item.get("question")
+    ]
+    prev_questions = [q for q in prev_questions if q]
+    prev_questions_list = json.dumps(prev_questions[-8:], indent=2)
+
     prompt = f"""
 You are an expert interviewer for the subject/role: "{subject}".
 Style: {style}.
 Generate exactly ONE interview question (1-2 sentences), and assign a difficulty: easy, medium, or hard.
 If there are previous Q&A, adapt difficulty accordingly (increase slightly over time unless answers are weak).
 
-Important style rules:
-
-Previous Q&A (most recent first):
-{json.dumps(previous_qa[-3:], indent=2)}
+Rules:
+- Do NOT repeat or closely paraphrase any of these previous questions:
+{prev_questions_list}
+- Vary the focus each time (concepts, scenarios, edge cases, trade-offs, debugging) to keep it fresh.
+- Keep it concise and specific.
 
 Return ONLY a valid JSON object with fields:
 {{
@@ -186,19 +249,41 @@ Return ONLY a valid JSON object with fields:
     "difficulty": "easy|medium|hard"
 }}
 """
-    raw = call_gemini(prompt, api_key, temperature=0.3, max_output_tokens=256)
-    try:
-        obj = _extract_json(raw)
-        q = (obj.get("question") or "").strip()
-        diff = (obj.get("difficulty") or "medium").strip().lower()
-        if diff not in {"easy", "medium", "hard"}:
-            diff = "medium"
-        if not q:
-            raise ValueError("Empty question")
-        return {"question": q, "difficulty": diff}
-    except Exception as e:
-        # Fallback: treat entire text as question, default difficulty
-        return {"question": raw.strip(), "difficulty": "medium"}
+    # Try up to 3 times to avoid duplicates and ensure a valid question
+    attempts = 0
+    last_raw = ""
+    prev_set = {q.lower() for q in prev_questions}
+    while attempts < 3:
+        temp_use = min(1.0, temperature + attempts * 0.1)
+        raw = call_gemini(
+            prompt,
+            api_key,
+            temperature=temp_use,
+            max_output_tokens=256,
+        )
+        last_raw = raw
+        try:
+            obj = _extract_json(raw)
+            q = (obj.get("question") or "").strip()
+            diff = (obj.get("difficulty") or "medium").strip().lower()
+            if diff not in {"easy", "medium", "hard"}:
+                diff = "medium"
+            if not q:
+                raise ValueError("Empty question")
+            # Avoid duplicates
+            if q.lower() in prev_set:
+                attempts += 1
+                continue
+            return {"question": q, "difficulty": diff}
+        except Exception:
+            attempts += 1
+            continue
+
+    # Fallback: treat entire text as question, default difficulty
+    return {
+        "question": (last_raw or "Question unavailable").strip(),
+        "difficulty": "medium",
+    }
 
 # ---------- Function to review & score ----------
 def review_and_score(subject: str, qa: List[Dict], api_key: str) -> str:
@@ -214,7 +299,7 @@ Also provide a one-sentence summary and three improvement suggestions. Do not co
 Input Q&A:
 {json.dumps(qa, indent=2)}
 
-Output a JSON object ONLY with this exact structure:
+Output a JSON object ONLY with this exact structure (no commentary, no Markdown, no extra keys):
 {{
   "summary": "<one-sentence summary>",
   "improvements": ["...","...","..."],
@@ -227,7 +312,7 @@ Output a JSON object ONLY with this exact structure:
     }}
   ]
 }}
-Be concise and keep JSON valid. Round quality_score to integers.
+Be concise and keep JSON valid. Return ONLY JSON. Round quality_score to integers. Do not include trailing commas.
 """
     return call_gemini(prompt, api_key, temperature=0.0, max_output_tokens=1200)
 
@@ -253,7 +338,17 @@ def compute_weighted_marks(qa: List[Dict], review: Dict) -> Dict:
     awarded_total = 0.0
     enriched = []
     for i, pq in enumerate(per_q):
-        quality = int(max(0, min(100, int(pq.get("quality_score", 0))))) if isinstance(pq.get("quality_score"), (int, float, str)) else 0
+        qraw = pq.get("quality_score", 0)
+        if isinstance(qraw, str):
+            # remove non-digits like % and spaces
+            qraw_clean = re.sub(r"[^0-9]", "", qraw)
+            qval = int(qraw_clean) if qraw_clean else 0
+        else:
+            try:
+                qval = int(float(qraw))
+            except Exception:
+                qval = 0
+        quality = int(max(0, min(100, qval)))
         w = weights[i] if i < len(weights) else 2
         max_marks = 100.0 * w / total_w
         awarded = round(max_marks * (quality / 100.0))
@@ -271,6 +366,19 @@ def compute_weighted_marks(qa: List[Dict], review: Dict) -> Dict:
         "per_question": enriched
     }
     return out
+
+# Auto-refresh every second for live countdown, only while running
+if st.session_state.started and not st.session_state.interview_ended:
+    refreshed = False
+    try:
+        from streamlit_autorefresh import st_autorefresh
+        st_autorefresh(interval=1000, key="ai_interviewer_live_timer")
+        refreshed = True
+    except Exception:
+        pass
+    if not refreshed:
+        # Fallback: simple meta refresh every 1s
+        st.markdown("<meta http-equiv='refresh' content='1'>", unsafe_allow_html=True)
 
 # ---------- Main interview flow ----------
 if st.session_state.started and not st.session_state.interview_ended:
@@ -291,42 +399,21 @@ if st.session_state.started and not st.session_state.interview_ended:
 
     cols = st.columns([1,1,1])
     with cols[0]:
-        if st.button("Submit Answer", key=f"submit_{st.session_state.question_index}"):
-            if not answer_text.strip():
-                st.warning("Please type an answer before submitting.")
-            else:
-                now = time.time()
-                st.session_state.qa.append({
-                    "question": st.session_state.current_q.get("question", ""),
-                    "answer": answer_text.strip(),
-                    "q_time": st.session_state.q_generated_time,
-                    "a_time": now,
-                    "difficulty": st.session_state.current_q.get("difficulty", "medium")
-                })
-                st.session_state.question_index += 1
-                st.session_state.current_q = None
-                # Clear the next answer box state proactively
-                st.session_state[f"answer_{st.session_state.question_index}"] = ""
-
-                # If reached max_questions, end
-                if st.session_state.question_index >= max_questions:
-                    st.success("Reached the maximum number of questions configured. Interview will end and be reviewed.")
-                    st.session_state.interview_ended = True
-                    st.session_state.started = False
-                st.rerun()
-
-    with cols[1]:
-        if st.button("Skip Question (generate next)", key=f"skip_{st.session_state.question_index}"):
-            # record skipped with empty answer (optional)
+        if st.button("Skip / Next", key=f"next_{st.session_state.question_index}"):
             now = time.time()
-            st.session_state.qa.append({
+            item = {
                 "question": st.session_state.current_q.get("question", ""),
-                "answer": "",
+                "answer": answer_text.strip(),
                 "q_time": st.session_state.q_generated_time,
                 "a_time": now,
-                "skipped": True,
                 "difficulty": st.session_state.current_q.get("difficulty", "medium")
-            })
+            }
+            if not item["answer"]:
+                item["skipped"] = True
+            if st.session_state.question_index < len(st.session_state.qa):
+                st.session_state.qa[st.session_state.question_index] = item
+            else:
+                st.session_state.qa.append(item)
             st.session_state.question_index += 1
             st.session_state.current_q = None
             st.session_state[f"answer_{st.session_state.question_index}"] = ""
@@ -336,18 +423,43 @@ if st.session_state.started and not st.session_state.interview_ended:
                 st.session_state.started = False
             st.rerun()
 
-    with cols[2]:
-        if st.button("Regenerate Question", key=f"regen_{st.session_state.question_index}"):
-            # regenerate current question
-            try:
-                q_obj = generate_question(subject, st.session_state.qa, followup_style, API_KEY)
-                st.session_state.current_q = q_obj
-                st.session_state.q_generated_time = time.time()
-                # Clear current answer box for regenerated question
-                st.session_state[f"answer_{st.session_state.question_index}"] = ""
+    with cols[1]:
+        if st.button("Previous", key=f"prev_{st.session_state.question_index}"):
+            if st.session_state.question_index > 0:
+                st.session_state.question_index -= 1
+                if st.session_state.question_index < len(st.session_state.qa):
+                    prev = st.session_state.qa[st.session_state.question_index]
+                    st.session_state.current_q = {
+                        "question": prev.get("question", ""),
+                        "difficulty": prev.get("difficulty", "medium"),
+                    }
+                    st.session_state.q_generated_time = prev.get("q_time", time.time())
+                    st.session_state[f"answer_{st.session_state.question_index}"] = prev.get("answer", "")
+                else:
+                    st.session_state.current_q = None
                 st.rerun()
-            except Exception as e:
-                st.error(f"Error regenerating question: {e}")
+
+    with cols[2]:
+        if st.button("Submit Exam", key="submit_exam"):
+            now = time.time()
+            curr_idx = st.session_state.question_index
+            item = {
+                "question": st.session_state.current_q.get("question", "") if st.session_state.current_q else "",
+                "answer": (st.session_state.get(f"answer_{curr_idx}", "") or "").strip(),
+                "q_time": st.session_state.get("q_generated_time", time.time()),
+                "a_time": now,
+                "difficulty": st.session_state.current_q.get("difficulty", "medium") if st.session_state.current_q else "medium",
+            }
+            if item["question"]:
+                if not item["answer"]:
+                    item["skipped"] = True
+                if curr_idx < len(st.session_state.qa):
+                    st.session_state.qa[curr_idx] = item
+                else:
+                    st.session_state.qa.append(item)
+            st.session_state.interview_ended = True
+            st.session_state.started = False
+            st.rerun()
 
     st.markdown("---")
     if st.session_state.qa:
@@ -379,6 +491,11 @@ if st.session_state.interview_ended and st.session_state.qa:
                 st.session_state.review_result = scored
             except Exception as e:
                 st.error(f"Failed to get review from Gemini: {e}")
+                with st.expander("Show raw model output"):
+                    try:
+                        st.code(raw, language="json")
+                    except Exception:
+                        st.write(raw)
                 st.stop()
 
     # Display results
