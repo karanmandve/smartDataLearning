@@ -1,0 +1,1018 @@
+2024-12-03 10:10:09.935 +05:30 [INF] User profile is available. Using 'C:\Users\karanmandve\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 10:10:10.278 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 10:10:10.283 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 10:10:10.424 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 10:10:10.426 +05:30 [INF] Hosting environment: Development
+2024-12-03 10:10:10.427 +05:30 [INF] Content root path: C:\Users\karanmandve\Desktop\karan mandve notes\Assessment 7\EComApplication\backend\backend\EComApplication\EComApplication
+2024-12-03 10:10:11.744 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 10:10:11.984 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 242.9558ms
+2024-12-03 10:10:12.357 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 10:10:12.366 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 8.6928ms
+2024-12-03 10:10:12.438 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 10:10:12.502 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 63.7781ms
+2024-12-03 10:10:12.650 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 10:10:12.801 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 151.4772ms
+2024-12-03 10:39:46.108 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/FGFG/FSDGF - null null
+2024-12-03 10:39:46.114 +05:30 [INF] CORS policy execution successful.
+2024-12-03 10:39:46.116 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 10:39:46.348 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 10:39:46.369 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 10:39:48.204 +05:30 [INF] Executed DbCommand (59ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 10:39:48.225 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 10:39:48.233 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 1860.092ms
+2024-12-03 10:39:48.234 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 10:39:48.240 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/FGFG/FSDGF - 401 null application/json; charset=utf-8 2132.4865ms
+2024-12-03 10:39:57.667 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/DSAF/ADFASD - null null
+2024-12-03 10:39:57.671 +05:30 [INF] CORS policy execution successful.
+2024-12-03 10:39:57.673 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 10:39:57.675 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 10:39:57.677 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 10:39:57.732 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 10:39:57.736 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 10:39:57.737 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 58.1883ms
+2024-12-03 10:39:57.739 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 10:39:57.740 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/DSAF/ADFASD - 401 null application/json; charset=utf-8 72.6011ms
+2024-12-03 10:40:32.069 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - null null
+2024-12-03 10:40:32.073 +05:30 [INF] CORS policy execution successful.
+2024-12-03 10:40:32.074 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 10:40:32.076 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 10:40:32.077 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 10:40:32.093 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 10:40:32.882 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 10:40:36.868 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 10:40:36.872 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 10:40:36.876 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 4795.8293ms
+2024-12-03 10:40:36.877 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 10:40:36.880 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - 200 null application/json; charset=utf-8 4810.5498ms
+2024-12-03 10:50:50.618 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - null null
+2024-12-03 10:50:50.623 +05:30 [INF] CORS policy execution successful.
+2024-12-03 10:50:50.624 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 10:50:50.625 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 10:50:50.626 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 10:50:50.722 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 10:50:51.220 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 10:50:54.744 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 10:50:54.751 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 10:50:54.762 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 4133.5764ms
+2024-12-03 10:50:54.770 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 10:50:54.774 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - 200 null application/json; charset=utf-8 4155.9109ms
+2024-12-03 10:53:32.381 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - null null
+2024-12-03 10:53:32.385 +05:30 [INF] CORS policy execution successful.
+2024-12-03 10:53:32.386 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 10:53:32.386 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 10:53:32.387 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 10:53:32.396 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 10:53:32.887 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 10:53:36.350 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 10:53:36.358 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 10:53:36.364 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3973.0225ms
+2024-12-03 10:53:36.365 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 10:53:36.366 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - 200 null application/json; charset=utf-8 3985.3166ms
+2024-12-03 11:00:49.380 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - null null
+2024-12-03 11:00:49.385 +05:30 [INF] CORS policy execution successful.
+2024-12-03 11:00:49.387 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 11:00:49.388 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:00:49.389 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 11:00:49.478 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 11:00:49.972 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 11:00:53.965 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 11:00:53.973 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 11:00:53.979 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 4588.1926ms
+2024-12-03 11:00:53.980 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:00:53.981 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - 200 null application/json; charset=utf-8 4601.3502ms
+2024-12-03 11:20:25.041 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - null null
+2024-12-03 11:20:25.045 +05:30 [INF] CORS policy execution successful.
+2024-12-03 11:20:25.046 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 11:20:25.046 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:20:25.047 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 11:20:25.134 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 11:20:25.627 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 11:20:29.218 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 11:20:29.225 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 11:20:29.232 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 4182.0987ms
+2024-12-03 11:20:29.233 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:20:29.235 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - 200 null application/json; charset=utf-8 4193.7981ms
+2024-12-03 11:22:01.125 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - null null
+2024-12-03 11:22:01.130 +05:30 [INF] CORS policy execution successful.
+2024-12-03 11:22:01.132 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 11:22:01.132 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:22:01.133 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 11:22:01.138 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 11:22:01.629 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 11:22:05.076 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 11:22:05.081 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 11:22:05.083 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3947.8512ms
+2024-12-03 11:22:05.084 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:22:05.085 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - 200 null application/json; charset=utf-8 3960.5879ms
+2024-12-03 11:22:54.431 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - null null
+2024-12-03 11:22:54.436 +05:30 [INF] CORS policy execution successful.
+2024-12-03 11:22:54.437 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 11:22:54.438 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:22:54.439 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 11:22:54.443 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 11:22:54.931 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 11:22:58.548 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 11:22:58.557 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 11:22:58.563 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 4121.9053ms
+2024-12-03 11:22:58.564 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:22:58.565 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - 200 null application/json; charset=utf-8 4133.5693ms
+2024-12-03 11:36:23.624 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - null null
+2024-12-03 11:36:23.629 +05:30 [INF] CORS policy execution successful.
+2024-12-03 11:36:23.629 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 11:36:23.630 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:36:23.631 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 11:36:23.729 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 11:36:24.225 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 11:36:27.802 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 11:36:27.811 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 11:36:27.819 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 4184.3413ms
+2024-12-03 11:36:27.820 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:36:27.821 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - 200 null application/json; charset=utf-8 4197.1453ms
+2024-12-03 11:48:43.599 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - null null
+2024-12-03 11:48:43.604 +05:30 [INF] CORS policy execution successful.
+2024-12-03 11:48:43.604 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 11:48:43.605 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:48:43.606 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 11:48:43.687 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 11:48:44.181 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 11:48:47.810 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 11:48:47.818 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 11:48:47.824 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 4216.1573ms
+2024-12-03 11:48:47.826 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 11:48:47.827 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123/mglMoQYTx&4ka - 200 null application/json; charset=utf-8 4228.324ms
+2024-12-03 11:49:14.956 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7238/api/User/Login - null null
+2024-12-03 11:49:14.960 +05:30 [INF] CORS policy execution successful.
+2024-12-03 11:49:14.962 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7238/api/User/Login - 204 null null 5.691ms
+2024-12-03 11:49:14.966 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7238/api/User/Login - application/json 73
+2024-12-03 11:49:14.968 +05:30 [INF] CORS policy execution successful.
+2024-12-03 11:49:14.969 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 11:49:14.970 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.LoginUser (EComApplication)'
+2024-12-03 11:49:14.974 +05:30 [INF] Route matched with {action = "LoginUser", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(domain.ModelDto.LoginDto) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 11:49:15.082 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__user_Username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__user_Username_0
+2024-12-03 11:49:15.583 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__user_Username_0='?' (Size = 4000), @__user_Otp_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [o].[Id], [o].[Code], [o].[Expiration], [o].[Username]
+FROM [Otp] AS [o]
+WHERE [o].[Username] = @__user_Username_0 AND [o].[Code] = @__user_Otp_1
+2024-12-03 11:49:15.592 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__userExist_UserTypeId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Name]
+FROM [UserTypes] AS [u]
+WHERE [u].[Id] = @__userExist_UserTypeId_0
+2024-12-03 11:49:15.720 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 11:49:15.735 +05:30 [INF] Executed action EComApplication.Controllers.UserController.LoginUser (EComApplication) in 757.7285ms
+2024-12-03 11:49:15.737 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.LoginUser (EComApplication)'
+2024-12-03 11:49:15.738 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7238/api/User/Login - 200 null application/json; charset=utf-8 771.719ms
+2024-12-03 11:58:32.713 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 11:58:32.716 +05:30 [INF] CORS policy execution successful.
+2024-12-03 11:58:32.717 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 11:58:32.718 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 404 0 null 4.7796ms
+2024-12-03 11:58:32.722 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123, Response status code: 404
+2024-12-03 11:59:49.609 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 11:59:49.613 +05:30 [INF] CORS policy execution successful.
+2024-12-03 11:59:49.614 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 11:59:49.614 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 404 0 null 5.7434ms
+2024-12-03 11:59:49.617 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123, Response status code: 404
+2024-12-03 12:00:47.129 +05:30 [INF] User profile is available. Using 'C:\Users\karanmandve\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 12:00:47.605 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 12:00:47.606 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 12:00:47.684 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 12:00:47.685 +05:30 [INF] Hosting environment: Development
+2024-12-03 12:00:47.686 +05:30 [INF] Content root path: C:\Users\karanmandve\Desktop\karan mandve notes\Assessment 7\EComApplication\backend\backend\EComApplication\EComApplication
+2024-12-03 12:00:47.986 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 12:00:48.286 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 300.009ms
+2024-12-03 12:00:48.428 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 12:00:48.428 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 12:00:48.436 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 7.1417ms
+2024-12-03 12:00:48.464 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 35.1524ms
+2024-12-03 12:00:48.590 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 12:00:48.681 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 91.3103ms
+2024-12-03 12:01:03.964 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 12:01:03.970 +05:30 [INF] CORS policy execution successful.
+2024-12-03 12:01:03.972 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 12:01:04.001 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 12:01:04.022 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 12:01:04.957 +05:30 [INF] Executed DbCommand (36ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 12:01:05.112 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 12:01:08.772 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 12:01:08.788 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 12:01:08.798 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 4771.4029ms
+2024-12-03 12:01:08.800 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 12:01:08.805 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 4841.548ms
+2024-12-03 12:30:33.428 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 12:30:33.441 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 12.9192ms
+2024-12-03 12:30:33.468 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 12:30:33.472 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 3.2573ms
+2024-12-03 12:30:33.505 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 12:30:33.515 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 10.2836ms
+2024-12-03 12:30:33.660 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 12:30:33.688 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.9642ms
+2024-12-03 12:30:39.316 +05:30 [INF] User profile is available. Using 'C:\Users\karanmandve\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 12:30:39.583 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 12:30:39.584 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 12:30:39.679 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 12:30:39.681 +05:30 [INF] Hosting environment: Development
+2024-12-03 12:30:39.682 +05:30 [INF] Content root path: C:\Users\karanmandve\Desktop\karan mandve notes\Assessment 7\EComApplication\backend\backend\EComApplication\EComApplication
+2024-12-03 12:30:39.873 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 12:30:40.077 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 204.6272ms
+2024-12-03 12:30:40.091 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 12:30:40.091 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 12:30:40.101 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 10.1507ms
+2024-12-03 12:30:40.125 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.3145ms
+2024-12-03 12:30:40.169 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 12:30:40.323 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 153.5771ms
+2024-12-03 12:31:03.609 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 12:31:03.622 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 13.3293ms
+2024-12-03 12:31:03.654 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 12:31:03.658 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 12:31:03.667 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 8.5308ms
+2024-12-03 12:31:03.674 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 20.1413ms
+2024-12-03 12:31:07.360 +05:30 [INF] User profile is available. Using 'C:\Users\karanmandve\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 12:31:07.593 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 12:31:07.595 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 12:31:07.677 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 12:31:07.679 +05:30 [INF] Hosting environment: Development
+2024-12-03 12:31:07.680 +05:30 [INF] Content root path: C:\Users\karanmandve\Desktop\karan mandve notes\Assessment 7\EComApplication\backend\backend\EComApplication\EComApplication
+2024-12-03 12:31:07.943 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 12:31:08.097 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 157.2029ms
+2024-12-03 12:31:08.110 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 12:31:08.110 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 12:31:08.120 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 10.3236ms
+2024-12-03 12:31:08.137 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 27.4833ms
+2024-12-03 12:31:08.177 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 12:31:08.306 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 128.9948ms
+2024-12-03 12:31:15.198 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/forget-password/daf/dafs - null null
+2024-12-03 12:31:15.238 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.ForgetPassword (EComApplication)'
+2024-12-03 12:31:15.257 +05:30 [INF] Route matched with {action = "ForgetPassword", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ForgetPassword(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 12:31:16.257 +05:30 [INF] Executed DbCommand (38ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 12:31:16.299 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[@__username_0='?' (Size = 4000), @__requestOtp_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [o].[Id], [o].[Code], [o].[Expiration], [o].[Username]
+FROM [Otp] AS [o]
+WHERE [o].[Username] = @__username_0 AND [o].[Code] = @__requestOtp_1 AND [o].[Expiration] > GETDATE()
+2024-12-03 12:31:16.308 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 12:31:16.317 +05:30 [INF] Executed action EComApplication.Controllers.UserController.ForgetPassword (EComApplication) in 1054.775ms
+2024-12-03 12:31:16.319 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.ForgetPassword (EComApplication)'
+2024-12-03 12:31:16.326 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/forget-password/daf/dafs - 401 null application/json; charset=utf-8 1128.9446ms
+2024-12-03 14:58:59.660 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/ - null null
+2024-12-03 14:58:59.668 +05:30 [INF] CORS policy execution successful.
+2024-12-03 14:58:59.670 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 14:58:59.672 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/ - 404 0 null 11.5919ms
+2024-12-03 14:58:59.676 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7238/api/User/sendotp/, Response status code: 404
+2024-12-03 15:00:25.394 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/ - null null
+2024-12-03 15:00:25.398 +05:30 [INF] CORS policy execution successful.
+2024-12-03 15:00:25.399 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 15:00:25.401 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/ - 404 0 null 6.8295ms
+2024-12-03 15:00:25.404 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7238/api/User/sendotp/, Response status code: 404
+2024-12-03 15:11:03.089 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 15:11:03.093 +05:30 [INF] CORS policy execution successful.
+2024-12-03 15:11:03.094 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 15:11:03.095 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:11:03.100 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 15:11:03.233 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 15:11:03.370 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 15:11:07.327 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 15:11:07.337 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 15:11:07.347 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 4244.4669ms
+2024-12-03 15:11:07.350 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:11:07.352 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 4262.3782ms
+2024-12-03 15:12:17.282 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/ads - null null
+2024-12-03 15:12:17.286 +05:30 [INF] CORS policy execution successful.
+2024-12-03 15:12:17.287 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 15:12:17.288 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:12:17.289 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 15:12:17.304 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 15:12:17.307 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 15:12:17.309 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 17.5423ms
+2024-12-03 15:12:17.311 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:12:17.312 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/ads - 401 null application/json; charset=utf-8 29.7662ms
+2024-12-03 15:12:26.961 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 15:12:26.964 +05:30 [INF] CORS policy execution successful.
+2024-12-03 15:12:26.964 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 15:12:26.965 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:12:26.966 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 15:12:26.971 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 15:12:26.979 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 15:12:30.691 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 15:12:30.693 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 15:12:30.695 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3727.2033ms
+2024-12-03 15:12:30.697 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:12:30.698 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3736.9393ms
+2024-12-03 15:16:03.871 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 15:16:03.874 +05:30 [INF] CORS policy execution successful.
+2024-12-03 15:16:03.874 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 15:16:03.875 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:16:03.876 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 15:16:03.882 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 15:16:03.887 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 15:16:07.331 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 15:16:07.337 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 15:16:07.339 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3460.0731ms
+2024-12-03 15:16:07.340 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:16:07.342 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3471.1377ms
+2024-12-03 15:16:50.651 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 15:16:50.655 +05:30 [INF] CORS policy execution successful.
+2024-12-03 15:16:50.657 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 15:16:50.657 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:16:50.658 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 15:16:50.663 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 15:16:50.669 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 15:16:54.418 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 15:16:54.423 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 15:16:54.425 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3764.9028ms
+2024-12-03 15:16:54.426 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:16:54.428 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3776.6587ms
+2024-12-03 15:47:56.202 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 15:47:56.206 +05:30 [INF] CORS policy execution successful.
+2024-12-03 15:47:56.207 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 15:47:56.208 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:47:56.209 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 15:47:56.297 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 15:47:56.304 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 15:48:00.087 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 15:48:00.090 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 15:48:00.091 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3879.851ms
+2024-12-03 15:48:00.093 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:48:00.094 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3892.1961ms
+2024-12-03 15:58:13.622 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 15:58:13.626 +05:30 [INF] CORS policy execution successful.
+2024-12-03 15:58:13.628 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 15:58:13.629 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:58:13.631 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 15:58:13.716 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 15:58:13.723 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 15:58:17.458 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 15:58:17.459 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 15:58:17.461 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3828.5497ms
+2024-12-03 15:58:17.463 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:58:17.464 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 15:58:17.467 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3844.6955ms
+2024-12-03 15:58:17.470 +05:30 [INF] CORS policy execution successful.
+2024-12-03 15:58:17.471 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 15:58:17.472 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:58:17.474 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 15:58:17.480 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 15:58:17.486 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 15:58:21.208 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 15:58:21.213 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 15:58:21.215 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3738.7889ms
+2024-12-03 15:58:21.217 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 15:58:21.218 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3753.7489ms
+2024-12-03 15:58:53.957 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/forget-password/EC_MANDVEK010123/313372 - null null
+2024-12-03 15:58:53.961 +05:30 [INF] CORS policy execution successful.
+2024-12-03 15:58:53.963 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 15:58:53.964 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.ForgetPassword (EComApplication)'
+2024-12-03 15:58:53.965 +05:30 [INF] Route matched with {action = "ForgetPassword", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ForgetPassword(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 15:58:53.969 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 15:58:53.975 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000), @__requestOtp_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [o].[Id], [o].[Code], [o].[Expiration], [o].[Username]
+FROM [Otp] AS [o]
+WHERE [o].[Username] = @__username_0 AND [o].[Code] = @__requestOtp_1 AND [o].[Expiration] > GETDATE()
+2024-12-03 15:58:54.249 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [Password] = @p0
+OUTPUT 1
+WHERE [Id] = @p1;
+2024-12-03 15:58:57.767 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 15:58:57.775 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 15:58:57.784 +05:30 [INF] Executed action EComApplication.Controllers.UserController.ForgetPassword (EComApplication) in 3816.9671ms
+2024-12-03 15:58:57.785 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.ForgetPassword (EComApplication)'
+2024-12-03 15:58:57.786 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/forget-password/EC_MANDVEK010123/313372 - 200 null application/json; charset=utf-8 3829.1722ms
+2024-12-03 16:04:58.128 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 16:04:58.131 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:04:58.132 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:04:58.133 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:04:58.135 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:04:58.217 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 16:04:58.223 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 16:05:01.714 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 16:05:01.722 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:05:01.729 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3591.9854ms
+2024-12-03 16:05:01.730 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:05:01.732 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3603.7629ms
+2024-12-03 16:05:36.448 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/forget-password/EC_MANDVEK010123/489614 - null null
+2024-12-03 16:05:36.451 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:05:36.453 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:05:36.454 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.ForgetPassword (EComApplication)'
+2024-12-03 16:05:36.455 +05:30 [INF] Route matched with {action = "ForgetPassword", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ForgetPassword(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:05:36.459 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 16:05:36.465 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000), @__requestOtp_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [o].[Id], [o].[Code], [o].[Expiration], [o].[Username]
+FROM [Otp] AS [o]
+WHERE [o].[Username] = @__username_0 AND [o].[Code] = @__requestOtp_1 AND [o].[Expiration] > GETDATE()
+2024-12-03 16:05:36.592 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [Password] = @p0
+OUTPUT 1
+WHERE [Id] = @p1;
+2024-12-03 16:05:40.061 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 16:05:40.069 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:05:40.081 +05:30 [INF] Executed action EComApplication.Controllers.UserController.ForgetPassword (EComApplication) in 3623.9151ms
+2024-12-03 16:05:40.091 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.ForgetPassword (EComApplication)'
+2024-12-03 16:05:40.098 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/forget-password/EC_MANDVEK010123/489614 - 200 null application/json; charset=utf-8 3649.8583ms
+2024-12-03 16:20:13.866 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 16:20:13.869 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:20:13.870 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:20:13.871 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:20:13.872 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:20:13.952 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 16:20:13.958 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 16:20:17.611 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 16:20:17.619 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:20:17.630 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3755.6925ms
+2024-12-03 16:20:17.636 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:20:17.638 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3771.4854ms
+2024-12-03 16:20:48.164 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 16:20:48.168 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:20:48.169 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:20:48.169 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:20:48.170 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:20:48.174 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 16:20:48.177 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 16:20:51.601 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 16:20:51.609 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:20:51.620 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3447.6611ms
+2024-12-03 16:20:51.625 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:20:51.626 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3461.837ms
+2024-12-03 16:21:18.397 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 16:21:18.401 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:21:18.402 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:21:18.403 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:21:18.404 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:21:18.409 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 16:21:18.415 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 16:21:21.816 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 16:21:21.824 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:21:21.835 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3428.9891ms
+2024-12-03 16:21:21.842 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:21:21.843 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3446.0702ms
+2024-12-03 16:22:34.813 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/forget-password/EC_MANDVEK010123/375311 - null null
+2024-12-03 16:22:34.817 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:22:34.818 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:22:34.819 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.ForgetPassword (EComApplication)'
+2024-12-03 16:22:34.819 +05:30 [INF] Route matched with {action = "ForgetPassword", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ForgetPassword(System.String, System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:22:34.825 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 16:22:34.831 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000), @__requestOtp_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [o].[Id], [o].[Code], [o].[Expiration], [o].[Username]
+FROM [Otp] AS [o]
+WHERE [o].[Username] = @__username_0 AND [o].[Code] = @__requestOtp_1 AND [o].[Expiration] > GETDATE()
+2024-12-03 16:22:34.958 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [Password] = @p0
+OUTPUT 1
+WHERE [Id] = @p1;
+2024-12-03 16:22:38.638 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 16:22:38.646 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:22:38.652 +05:30 [INF] Executed action EComApplication.Controllers.UserController.ForgetPassword (EComApplication) in 3830.9192ms
+2024-12-03 16:22:38.654 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.ForgetPassword (EComApplication)'
+2024-12-03 16:22:38.655 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/forget-password/EC_MANDVEK010123/375311 - 200 null application/json; charset=utf-8 3841.6497ms
+2024-12-03 16:24:17.550 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 16:24:17.555 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:24:17.555 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:24:17.556 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:24:17.557 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:24:17.562 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 16:24:17.567 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 16:24:21.039 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 16:24:21.044 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:24:21.046 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3487.1516ms
+2024-12-03 16:24:21.047 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:24:21.048 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3498.1139ms
+2024-12-03 16:24:36.350 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 16:24:36.355 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:24:36.355 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:24:36.356 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:24:36.357 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:24:36.362 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 16:24:36.368 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 16:24:39.839 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 16:24:39.846 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:24:39.857 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3497.7328ms
+2024-12-03 16:24:39.860 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:24:39.861 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3510.5552ms
+2024-12-03 16:27:11.788 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 16:27:11.792 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:27:11.793 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:27:11.794 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:27:11.795 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:27:11.801 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 16:27:11.805 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 16:27:16.205 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 16:27:16.207 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:27:16.210 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 4412.4392ms
+2024-12-03 16:27:16.211 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:27:16.212 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 4423.6115ms
+2024-12-03 16:27:50.250 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7238/api/User/Login - null null
+2024-12-03 16:27:50.253 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:27:50.254 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7238/api/User/Login - 204 null null 4.9386ms
+2024-12-03 16:27:50.259 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7238/api/User/Login - application/json 73
+2024-12-03 16:27:50.262 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:27:50.262 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:27:50.263 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.LoginUser (EComApplication)'
+2024-12-03 16:27:50.267 +05:30 [INF] Route matched with {action = "LoginUser", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(domain.ModelDto.LoginDto) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:27:50.315 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__user_Username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__user_Username_0
+2024-12-03 16:27:50.446 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__user_Username_0='?' (Size = 4000), @__user_Otp_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [o].[Id], [o].[Code], [o].[Expiration], [o].[Username]
+FROM [Otp] AS [o]
+WHERE [o].[Username] = @__user_Username_0 AND [o].[Code] = @__user_Otp_1
+2024-12-03 16:27:50.455 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__userExist_UserTypeId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Name]
+FROM [UserTypes] AS [u]
+WHERE [u].[Id] = @__userExist_UserTypeId_0
+2024-12-03 16:27:50.527 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:27:50.538 +05:30 [INF] Executed action EComApplication.Controllers.UserController.LoginUser (EComApplication) in 268.8217ms
+2024-12-03 16:27:50.540 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.LoginUser (EComApplication)'
+2024-12-03 16:27:50.541 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7238/api/User/Login - 200 null application/json; charset=utf-8 282.2088ms
+2024-12-03 16:39:48.176 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 16:39:48.179 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:39:48.180 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:39:48.181 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:39:48.182 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:39:48.268 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 16:39:48.276 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 16:39:52.017 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 16:39:52.025 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:39:52.031 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3847.5123ms
+2024-12-03 16:39:52.033 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 16:39:52.034 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3857.9982ms
+2024-12-03 16:40:10.795 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7238/api/User/Login - null null
+2024-12-03 16:40:10.799 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:40:10.800 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7238/api/User/Login - 204 null null 4.6783ms
+2024-12-03 16:40:10.803 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7238/api/User/Login - application/json 73
+2024-12-03 16:40:10.806 +05:30 [INF] CORS policy execution successful.
+2024-12-03 16:40:10.806 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 16:40:10.807 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.LoginUser (EComApplication)'
+2024-12-03 16:40:10.808 +05:30 [INF] Route matched with {action = "LoginUser", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(domain.ModelDto.LoginDto) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 16:40:10.814 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__user_Username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__user_Username_0
+2024-12-03 16:40:10.942 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__user_Username_0='?' (Size = 4000), @__user_Otp_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [o].[Id], [o].[Code], [o].[Expiration], [o].[Username]
+FROM [Otp] AS [o]
+WHERE [o].[Username] = @__user_Username_0 AND [o].[Code] = @__user_Otp_1
+2024-12-03 16:40:10.947 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__userExist_UserTypeId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Name]
+FROM [UserTypes] AS [u]
+WHERE [u].[Id] = @__userExist_UserTypeId_0
+2024-12-03 16:40:10.950 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 16:40:10.951 +05:30 [INF] Executed action EComApplication.Controllers.UserController.LoginUser (EComApplication) in 140.9617ms
+2024-12-03 16:40:10.952 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.LoginUser (EComApplication)'
+2024-12-03 16:40:10.954 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7238/api/User/Login - 200 null application/json; charset=utf-8 150.288ms
+2024-12-03 18:14:07.357 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 18:14:07.360 +05:30 [INF] CORS policy execution successful.
+2024-12-03 18:14:07.361 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 18:14:07.362 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 18:14:07.363 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 18:14:07.445 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 18:14:07.454 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 18:14:11.583 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 18:14:11.592 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 18:14:11.603 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 4237.5501ms
+2024-12-03 18:14:11.611 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 18:14:11.612 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 4255.4247ms
+2024-12-03 18:15:16.344 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - null null
+2024-12-03 18:15:16.348 +05:30 [INF] CORS policy execution successful.
+2024-12-03 18:15:16.348 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 18:15:16.349 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 18:15:16.350 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 18:15:16.355 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 18:15:16.360 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 18:15:19.821 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 18:15:19.829 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 18:15:19.840 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 3487.7653ms
+2024-12-03 18:15:19.846 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 18:15:19.848 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK010123 - 200 null application/json; charset=utf-8 3503.8946ms
+2024-12-03 18:15:42.373 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7238/api/User/Login - null null
+2024-12-03 18:15:42.377 +05:30 [INF] CORS policy execution successful.
+2024-12-03 18:15:42.377 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7238/api/User/Login - 204 null null 4.0995ms
+2024-12-03 18:15:42.382 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7238/api/User/Login - application/json 73
+2024-12-03 18:15:42.384 +05:30 [INF] CORS policy execution successful.
+2024-12-03 18:15:42.386 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 18:15:42.387 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.LoginUser (EComApplication)'
+2024-12-03 18:15:42.388 +05:30 [INF] Route matched with {action = "LoginUser", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(domain.ModelDto.LoginDto) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 18:15:42.392 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__user_Username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__user_Username_0
+2024-12-03 18:15:42.522 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@__user_Username_0='?' (Size = 4000), @__user_Otp_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [o].[Id], [o].[Code], [o].[Expiration], [o].[Username]
+FROM [Otp] AS [o]
+WHERE [o].[Username] = @__user_Username_0 AND [o].[Code] = @__user_Otp_1
+2024-12-03 18:15:42.527 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__userExist_UserTypeId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Name]
+FROM [UserTypes] AS [u]
+WHERE [u].[Id] = @__userExist_UserTypeId_0
+2024-12-03 18:15:42.530 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 18:15:42.532 +05:30 [INF] Executed action EComApplication.Controllers.UserController.LoginUser (EComApplication) in 142.3521ms
+2024-12-03 18:15:42.533 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.LoginUser (EComApplication)'
+2024-12-03 18:15:42.534 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7238/api/User/Login - 200 null application/json; charset=utf-8 152.4444ms
+2024-12-03 22:08:05.629 +05:30 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 22:08:05.993 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 22:08:05.994 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 22:08:06.125 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 22:08:06.127 +05:30 [INF] Hosting environment: Development
+2024-12-03 22:08:06.128 +05:30 [INF] Content root path: C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\EComApplication
+2024-12-03 22:08:08.096 +05:30 [WRN] As of ""2024-12-03T16:38:08.0793276+00:00"", the heartbeat has been running for ""00:00:01.2229050"" which is longer than ""00:00:01"". This could be caused by thread pool starvation.
+2024-12-03 22:08:08.524 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 22:08:09.269 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 753.6929ms
+2024-12-03 22:08:09.327 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 22:08:09.339 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 22:08:09.345 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 18.245ms
+2024-12-03 22:08:09.699 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 359.348ms
+2024-12-03 22:08:10.068 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 22:08:10.298 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 229.9956ms
+2024-12-03 22:14:10.989 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7238/api/User/register - multipart/form-data; boundary=----WebKitFormBoundaryzu1GcPx4Peglatf3 23627
+2024-12-03 22:14:10.997 +05:30 [INF] CORS policy execution successful.
+2024-12-03 22:14:11.002 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 22:14:11.123 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.RegisterUser (EComApplication)'
+2024-12-03 22:14:11.181 +05:30 [INF] Route matched with {action = "RegisterUser", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] RegisterUser(domain.ModelDto.RegisterDto) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 22:14:13.533 +05:30 [INF] Executed DbCommand (55ms) [Parameters=[@__registerUser_Email_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__registerUser_Email_0
+2024-12-03 22:14:14.396 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 22:14:15.908 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int32), @p2='?' (DbType = Date), @p3='?' (DbType = DateTime2), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = Boolean), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (Size = 4000), @p10='?' (Size = 4000), @p11='?' (DbType = Int32), @p12='?' (DbType = Int32), @p13='?' (Size = 4000), @p14='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Address], [CountryId], [DOB], [DateCreated], [Email], [FirstName], [IsDeleted], [LastName], [Mobile], [Password], [ProfileImageUrl], [StateId], [UserTypeId], [Username], [Zipcode])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14);
+2024-12-03 22:14:23.411 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 22:14:23.421 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 22:14:23.436 +05:30 [INF] Executed action EComApplication.Controllers.UserController.RegisterUser (EComApplication) in 12249.347ms
+2024-12-03 22:14:23.439 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.RegisterUser (EComApplication)'
+2024-12-03 22:14:23.453 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7238/api/User/register - 200 null application/json; charset=utf-8 12464.1059ms
+2024-12-03 22:16:32.952 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - null null
+2024-12-03 22:16:32.955 +05:30 [INF] CORS policy execution successful.
+2024-12-03 22:16:32.956 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 22:16:32.959 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:16:32.965 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 22:16:33.064 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 22:16:33.110 +05:30 [ERR] Failed executing DbCommand (16ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 22:16:33.144 +05:30 [ERR] An exception occurred in the database while saving changes for context type 'infrastructure.AppDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Username'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:bbee8932-f2ff-4da9-aa73-f1e19072c124
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Username'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:bbee8932-f2ff-4da9-aa73-f1e19072c124
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2024-12-03 22:16:33.154 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 186.6115ms
+2024-12-03 22:16:33.156 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:16:33.159 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Username'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:bbee8932-f2ff-4da9-aa73-f1e19072c124
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at core.App.User.Command.SendOtpQueryHandler.Handle(SendOtpCommand request, CancellationToken cancellationToken) in C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\core\App\User\Command\SendOtpCommand.cs:line 54
+   at EComApplication.Controllers.UserController.SendOtp(String username) in C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\EComApplication\Controllers\UserController.cs:line 100
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2024-12-03 22:16:33.220 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - 500 null text/plain; charset=utf-8 268.2341ms
+2024-12-03 22:17:43.505 +05:30 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 22:17:43.696 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 22:17:43.697 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 22:17:43.792 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 22:17:43.794 +05:30 [INF] Hosting environment: Development
+2024-12-03 22:17:43.795 +05:30 [INF] Content root path: C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\EComApplication
+2024-12-03 22:17:43.860 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 22:17:44.079 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 220.487ms
+2024-12-03 22:17:44.103 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 22:17:44.107 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 22:17:44.112 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 8.4866ms
+2024-12-03 22:17:44.148 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 40.2918ms
+2024-12-03 22:17:44.232 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 22:17:44.344 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 111.4312ms

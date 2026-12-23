@@ -1,0 +1,445 @@
+2024-12-03 22:17:44.974 +05:30 [INF] Executed DbCommand (40ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2024-12-03 22:17:45.083 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2024-12-03 22:17:45.126 +05:30 [INF] Executed DbCommand (38ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2024-12-03 22:17:45.277 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2024-12-03 22:17:45.298 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2024-12-03 22:17:45.300 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2024-12-03 22:17:45.308 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2024-12-03 22:17:45.337 +05:30 [INF] Applying migration '20241202051628_otp model change'.
+2024-12-03 22:17:46.065 +05:30 [INF] Executed DbCommand (710ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_rename N'[Otp].[Email]', N'Username', 'COLUMN';
+2024-12-03 22:17:46.077 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20241202051628_otp model change', N'9.0.0');
+2024-12-03 22:17:46.095 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2024-12-03 22:18:07.821 +05:30 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 22:18:07.952 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 22:18:07.954 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 22:18:08.047 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 22:18:08.048 +05:30 [INF] Hosting environment: Development
+2024-12-03 22:18:08.050 +05:30 [INF] Content root path: C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\EComApplication
+2024-12-03 22:18:08.398 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 22:18:08.548 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 151.2027ms
+2024-12-03 22:18:08.558 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 22:18:08.558 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 22:18:08.567 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 9.4137ms
+2024-12-03 22:18:08.600 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.5188ms
+2024-12-03 22:18:08.660 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 22:18:08.779 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 118.6486ms
+2024-12-03 22:18:16.982 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 22:18:16.996 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 14.0855ms
+2024-12-03 22:18:17.011 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 22:18:17.016 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 22:18:17.020 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 4.7406ms
+2024-12-03 22:18:17.028 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 16.8025ms
+2024-12-03 22:18:17.086 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 22:18:17.111 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.3924ms
+2024-12-03 22:18:18.018 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 22:18:18.022 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 4.5165ms
+2024-12-03 22:18:18.038 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 22:18:18.038 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 22:18:18.042 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 4.755ms
+2024-12-03 22:18:18.049 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 10.8832ms
+2024-12-03 22:18:18.100 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 22:18:18.118 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 18.2085ms
+2024-12-03 22:18:21.597 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - null null
+2024-12-03 22:18:21.603 +05:30 [INF] CORS policy execution successful.
+2024-12-03 22:18:21.605 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 22:18:21.639 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:18:21.663 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 22:18:22.790 +05:30 [INF] Executed DbCommand (39ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 22:18:23.000 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 22:18:48.055 +05:30 [ERR] SMTP error sending email to karanmandve@yopmail.com: Failure sending mail.
+System.Net.Mail.SmtpException: Failure sending mail.
+ ---> System.IO.IOException: Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+ ---> System.Net.Sockets.SocketException (10054): An existing connection was forcibly closed by the remote host.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Threading.Tasks.TaskToAsyncResult.End(IAsyncResult asyncResult)
+   at System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.TlsStreamAuthenticateCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SmtpClient.ConnectCallback(IAsyncResult result)
+   --- End of inner exception stack trace ---
+   at core.Service.EmailService.SendEmailAsync(String to, String subject, String body) in C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\core\Service\EmailService.cs:line 61
+2024-12-03 22:18:48.075 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 26406.5479ms
+2024-12-03 22:18:48.078 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:18:48.080 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: SMTP error sending email to karanmandve@yopmail.com: Failure sending mail.
+ ---> System.Net.Mail.SmtpException: Failure sending mail.
+ ---> System.IO.IOException: Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+ ---> System.Net.Sockets.SocketException (10054): An existing connection was forcibly closed by the remote host.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Threading.Tasks.TaskToAsyncResult.End(IAsyncResult asyncResult)
+   at System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.TlsStreamAuthenticateCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SmtpClient.ConnectCallback(IAsyncResult result)
+   --- End of inner exception stack trace ---
+   at core.Service.EmailService.SendEmailAsync(String to, String subject, String body) in C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\core\Service\EmailService.cs:line 61
+   --- End of inner exception stack trace ---
+   at core.Service.EmailService.SendEmailAsync(String to, String subject, String body) in C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\core\Service\EmailService.cs:line 67
+   at core.App.User.Command.SendOtpQueryHandler.Handle(SendOtpCommand request, CancellationToken cancellationToken) in C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\core\App\User\Command\SendOtpCommand.cs:line 57
+   at EComApplication.Controllers.UserController.SendOtp(String username) in C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\EComApplication\Controllers\UserController.cs:line 100
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2024-12-03 22:18:48.097 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - 500 null text/plain; charset=utf-8 26500.2352ms
+2024-12-03 22:22:21.818 +05:30 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 22:22:22.742 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 22:22:22.745 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 22:22:22.955 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 22:22:22.956 +05:30 [INF] Hosting environment: Development
+2024-12-03 22:22:22.957 +05:30 [INF] Content root path: C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\EComApplication
+2024-12-03 22:22:24.480 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 22:22:26.318 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 1867.8388ms
+2024-12-03 22:22:26.420 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 22:22:26.420 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 22:22:26.430 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 10.881ms
+2024-12-03 22:22:26.471 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 51.3819ms
+2024-12-03 22:22:26.558 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 22:22:26.706 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 148.3277ms
+2024-12-03 22:22:40.945 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - null null
+2024-12-03 22:22:40.956 +05:30 [INF] CORS policy execution successful.
+2024-12-03 22:22:40.960 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 22:22:41.093 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:22:41.145 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 22:22:46.924 +05:30 [INF] Executed DbCommand (59ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 22:23:26.491 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 22:24:18.637 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 22:24:31.935 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 22:24:32.033 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 110877.7044ms
+2024-12-03 22:24:32.035 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:24:32.046 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - 200 null application/json; charset=utf-8 111101.2553ms
+2024-12-03 22:24:46.337 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - null null
+2024-12-03 22:24:46.351 +05:30 [INF] CORS policy execution successful.
+2024-12-03 22:24:46.352 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 22:24:46.355 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:24:46.357 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 22:24:49.540 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 22:24:54.927 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 22:24:59.400 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 22:24:59.401 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 22:24:59.402 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 13043.4245ms
+2024-12-03 22:24:59.403 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:24:59.404 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - 200 null application/json; charset=utf-8 13067.2547ms
+2024-12-03 22:25:54.161 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - null null
+2024-12-03 22:25:54.164 +05:30 [INF] CORS policy execution successful.
+2024-12-03 22:25:54.165 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 22:25:54.169 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:25:54.170 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 22:25:54.204 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 22:25:54.213 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 22:25:59.205 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 22:25:59.206 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 22:25:59.207 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 5034.3123ms
+2024-12-03 22:25:59.208 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:25:59.209 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - 200 null application/json; charset=utf-8 5048.3793ms
+2024-12-03 22:26:46.657 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - null null
+2024-12-03 22:26:46.696 +05:30 [INF] CORS policy execution successful.
+2024-12-03 22:26:46.698 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 22:26:46.698 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:26:46.699 +05:30 [INF] Route matched with {action = "SendOtp", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SendOtp(System.String) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 22:26:46.706 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2024-12-03 22:26:46.716 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Otp] ([Code], [Expiration], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2024-12-03 22:26:51.742 +05:30 [INF] Email sent successfully to karanmandve@yopmail.com
+2024-12-03 22:26:51.744 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 22:26:51.745 +05:30 [INF] Executed action EComApplication.Controllers.UserController.SendOtp (EComApplication) in 5042.028ms
+2024-12-03 22:26:51.745 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.SendOtp (EComApplication)'
+2024-12-03 22:26:51.747 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/api/User/sendotp/EC_MANDVEK310377 - 200 null application/json; charset=utf-8 5090.4644ms
+2024-12-03 22:27:35.160 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7238/api/User/Login - null null
+2024-12-03 22:27:35.170 +05:30 [INF] CORS policy execution successful.
+2024-12-03 22:27:35.172 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7238/api/User/Login - 204 null null 11.9613ms
+2024-12-03 22:27:35.177 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7238/api/User/Login - application/json 73
+2024-12-03 22:27:35.179 +05:30 [INF] CORS policy execution successful.
+2024-12-03 22:27:35.180 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 22:27:35.181 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.UserController.LoginUser (EComApplication)'
+2024-12-03 22:27:35.194 +05:30 [INF] Route matched with {action = "LoginUser", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(domain.ModelDto.LoginDto) on controller EComApplication.Controllers.UserController (EComApplication).
+2024-12-03 22:27:35.321 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__user_Username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[CountryId], [u].[DOB], [u].[DateCreated], [u].[Email], [u].[FirstName], [u].[IsDeleted], [u].[LastName], [u].[Mobile], [u].[Password], [u].[ProfileImageUrl], [u].[StateId], [u].[UserTypeId], [u].[Username], [u].[Zipcode]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__user_Username_0
+2024-12-03 22:27:36.741 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@__user_Username_0='?' (Size = 4000), @__user_Otp_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [o].[Id], [o].[Code], [o].[Expiration], [o].[Username]
+FROM [Otp] AS [o]
+WHERE [o].[Username] = @__user_Username_0 AND [o].[Code] = @__user_Otp_1
+2024-12-03 22:27:36.774 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[@__userExist_UserTypeId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Name]
+FROM [UserTypes] AS [u]
+WHERE [u].[Id] = @__userExist_UserTypeId_0
+2024-12-03 22:27:37.055 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 22:27:37.089 +05:30 [INF] Executed action EComApplication.Controllers.UserController.LoginUser (EComApplication) in 1893.357ms
+2024-12-03 22:27:37.092 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.UserController.LoginUser (EComApplication)'
+2024-12-03 22:27:37.095 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7238/api/User/Login - 200 null application/json; charset=utf-8 1918.3334ms
+2024-12-03 23:05:10.004 +05:30 [INF] Executed DbCommand (50ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2024-12-03 23:05:10.167 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2024-12-03 23:05:10.207 +05:30 [INF] Executed DbCommand (35ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2024-12-03 23:05:10.303 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2024-12-03 23:05:10.316 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2024-12-03 23:05:10.317 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2024-12-03 23:05:10.325 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2024-12-03 23:05:10.341 +05:30 [INF] Applying migration '20241203173458_product table added'.
+2024-12-03 23:05:10.390 +05:30 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Products] (
+    [Id] int NOT NULL IDENTITY,
+    [ProductName] nvarchar(max) NULL,
+    [ProductCode] nvarchar(max) NULL,
+    [ProductImageUrl] nvarchar(max) NULL,
+    [UsedId] int NOT NULL,
+    [Category] nvarchar(max) NULL,
+    [Brand] nvarchar(max) NULL,
+    [SellingPrice] real NOT NULL,
+    [PurchasePrice] real NOT NULL,
+    [PurchaseDate] datetime2 NOT NULL,
+    [Stock] int NOT NULL,
+    CONSTRAINT [PK_Products] PRIMARY KEY ([Id])
+);
+2024-12-03 23:05:10.399 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20241203173458_product table added', N'9.0.0');
+2024-12-03 23:05:10.412 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2024-12-03 23:06:08.398 +05:30 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 23:06:08.738 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 23:06:08.739 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 23:06:08.844 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 23:06:08.845 +05:30 [INF] Hosting environment: Development
+2024-12-03 23:06:08.846 +05:30 [INF] Content root path: C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\EComApplication
+2024-12-03 23:06:10.160 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 23:06:10.619 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 463.3669ms
+2024-12-03 23:06:11.088 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 23:06:11.111 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:06:11.131 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 19.1416ms
+2024-12-03 23:06:11.180 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 91.8354ms
+2024-12-03 23:06:11.700 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 23:06:11.956 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 255.9761ms
+2024-12-03 23:06:14.799 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:06:14.809 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 14.3747ms
+2024-12-03 23:06:16.467 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 23:06:16.475 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 7.8196ms
+2024-12-03 23:06:16.500 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 23:06:16.506 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:06:16.510 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 4.1761ms
+2024-12-03 23:06:16.517 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 17.0747ms
+2024-12-03 23:06:16.583 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 23:06:16.614 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 30.932ms
+2024-12-03 23:09:50.563 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 23:09:50.583 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 20.2008ms
+2024-12-03 23:09:50.627 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:09:50.631 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 3.4375ms
+2024-12-03 23:09:50.638 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 23:09:50.641 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/swagger-ui-standalone-preset.js - null null
+2024-12-03 23:09:50.643 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/swagger-ui-bundle.js - null null
+2024-12-03 23:09:50.646 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:09:50.649 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 3.1091ms
+2024-12-03 23:09:50.653 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 15.5973ms
+2024-12-03 23:09:50.681 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2024-12-03 23:09:50.682 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/swagger-ui-standalone-preset.js - 200 339486 text/javascript 43.6663ms
+2024-12-03 23:09:50.685 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2024-12-03 23:09:50.686 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/swagger-ui-bundle.js - 200 1096145 text/javascript 43.2235ms
+2024-12-03 23:09:50.746 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 23:09:50.761 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.1403ms
+2024-12-03 23:09:55.980 +05:30 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 23:09:56.172 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 23:09:56.174 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 23:09:56.376 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 23:09:56.376 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 23:09:56.455 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 23:09:56.462 +05:30 [INF] Hosting environment: Development
+2024-12-03 23:09:56.465 +05:30 [INF] Content root path: C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\EComApplication
+2024-12-03 23:09:56.559 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 188.0324ms
+2024-12-03 23:09:56.750 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 378.2148ms
+2024-12-03 23:09:56.817 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:09:56.817 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 23:09:56.826 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 8.6517ms
+2024-12-03 23:09:56.833 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 16.0117ms
+2024-12-03 23:09:56.874 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 23:09:57.011 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 137.885ms
+2024-12-03 23:09:57.258 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:09:57.261 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 23:09:57.263 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 4.2812ms
+2024-12-03 23:09:57.270 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 9.1758ms
+2024-12-03 23:13:22.872 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7238/api/Product/add-product?ProductName=Sk%20Hynix%2016GB%20Laptop%20RAM&ProductCode=PC4-21300&UsedId=6&Category=Computer%20and%20Accesories&Brand=Hynix&SellingPrice=2000&PurchasePrice=1000&PurchaseDate=2023-12-01T10%3A30%3A00Z&Stock=100 - multipart/form-data; boundary=----WebKitFormBoundaryXQS4tLl4NEdiglH5 45866
+2024-12-03 23:13:22.884 +05:30 [INF] CORS policy execution failed.
+2024-12-03 23:13:22.886 +05:30 [INF] Request origin https://localhost:7238 does not have permission to access the resource.
+2024-12-03 23:13:22.888 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 23:13:22.931 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.ProductController.AddProduct (EComApplication)'
+2024-12-03 23:13:22.980 +05:30 [INF] Route matched with {action = "AddProduct", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddProduct(domain.ModelDto.ProductDto) on controller EComApplication.Controllers.ProductController (EComApplication).
+2024-12-03 23:13:25.576 +05:30 [INF] Executed DbCommand (48ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (DbType = DateTime2), @p6='?' (DbType = Single), @p7='?' (DbType = Single), @p8='?' (DbType = Int32), @p9='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Products] ([Brand], [Category], [ProductCode], [ProductImageUrl], [ProductName], [PurchaseDate], [PurchasePrice], [SellingPrice], [Stock], [UsedId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+2024-12-03 23:13:25.629 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`2[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 23:13:25.644 +05:30 [INF] Executed action EComApplication.Controllers.ProductController.AddProduct (EComApplication) in 2656.1929ms
+2024-12-03 23:13:25.648 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.ProductController.AddProduct (EComApplication)'
+2024-12-03 23:13:25.660 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7238/api/Product/add-product?ProductName=Sk%20Hynix%2016GB%20Laptop%20RAM&ProductCode=PC4-21300&UsedId=6&Category=Computer%20and%20Accesories&Brand=Hynix&SellingPrice=2000&PurchasePrice=1000&PurchaseDate=2023-12-01T10%3A30%3A00Z&Stock=100 - 200 null application/json; charset=utf-8 2788.1368ms
+2024-12-03 23:14:09.630 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7238/api/Product/add-product?ProductName=crucial%2016GB%20Laptop%20RAM&ProductCode=PC4-21300&UsedId=6&Category=Computer%20and%20Accesories&Brand=Hynix&SellingPrice=2000&PurchasePrice=1000&PurchaseDate=2023-12-01T10%3A30%3A00Z&Stock=100 - multipart/form-data; boundary=----WebKitFormBoundaryz7bMIHYU4x4BBl8o 45866
+2024-12-03 23:14:09.634 +05:30 [INF] CORS policy execution failed.
+2024-12-03 23:14:09.636 +05:30 [INF] Request origin https://localhost:7238 does not have permission to access the resource.
+2024-12-03 23:14:09.638 +05:30 [INF] No CORS policy found for the specified request.
+2024-12-03 23:14:09.641 +05:30 [INF] Executing endpoint 'EComApplication.Controllers.ProductController.AddProduct (EComApplication)'
+2024-12-03 23:14:09.642 +05:30 [INF] Route matched with {action = "AddProduct", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddProduct(domain.ModelDto.ProductDto) on controller EComApplication.Controllers.ProductController (EComApplication).
+2024-12-03 23:14:11.334 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (DbType = DateTime2), @p6='?' (DbType = Single), @p7='?' (DbType = Single), @p8='?' (DbType = Int32), @p9='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Products] ([Brand], [Category], [ProductCode], [ProductImageUrl], [ProductName], [PurchaseDate], [PurchasePrice], [SellingPrice], [Stock], [UsedId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+2024-12-03 23:14:11.339 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`2[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2024-12-03 23:14:11.340 +05:30 [INF] Executed action EComApplication.Controllers.ProductController.AddProduct (EComApplication) in 1694.5603ms
+2024-12-03 23:14:11.341 +05:30 [INF] Executed endpoint 'EComApplication.Controllers.ProductController.AddProduct (EComApplication)'
+2024-12-03 23:14:11.341 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7238/api/Product/add-product?ProductName=crucial%2016GB%20Laptop%20RAM&ProductCode=PC4-21300&UsedId=6&Category=Computer%20and%20Accesories&Brand=Hynix&SellingPrice=2000&PurchasePrice=1000&PurchaseDate=2023-12-01T10%3A30%3A00Z&Stock=100 - 200 null application/json; charset=utf-8 1711.4541ms
+2024-12-03 23:16:12.601 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 23:16:12.621 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 19.2897ms
+2024-12-03 23:16:12.688 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:16:12.692 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 3.3878ms
+2024-12-03 23:16:12.732 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 23:16:12.740 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 8.5819ms
+2024-12-03 23:16:13.077 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 23:16:13.104 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.1569ms
+2024-12-03 23:16:35.916 +05:30 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 23:16:36.058 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 23:16:36.059 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 23:16:36.149 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 23:16:36.151 +05:30 [INF] Hosting environment: Development
+2024-12-03 23:16:36.152 +05:30 [INF] Content root path: C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\EComApplication
+2024-12-03 23:16:36.365 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 23:16:36.521 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 156.8586ms
+2024-12-03 23:16:36.555 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:16:36.558 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 23:16:36.565 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 10.6138ms
+2024-12-03 23:16:36.604 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 45.4452ms
+2024-12-03 23:16:36.695 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 23:16:36.852 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 156.7326ms
+2024-12-03 23:16:38.900 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 23:16:38.926 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 26.2807ms
+2024-12-03 23:16:38.966 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:16:38.966 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 23:16:38.973 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 6.5596ms
+2024-12-03 23:16:38.993 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.4306ms
+2024-12-03 23:16:39.116 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 23:16:39.154 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 37.172ms
+2024-12-03 23:16:46.296 +05:30 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-03 23:16:46.438 +05:30 [INF] Now listening on: https://localhost:7238
+2024-12-03 23:16:46.444 +05:30 [INF] Now listening on: http://localhost:5047
+2024-12-03 23:16:46.549 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-03 23:16:46.551 +05:30 [INF] Hosting environment: Development
+2024-12-03 23:16:46.552 +05:30 [INF] Content root path: C:\Users\user\Desktop\smartDataLearning\Assessment 7\EComApplication\backend\EComApplication\EComApplication
+2024-12-03 23:16:46.662 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 23:16:46.891 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 232.1034ms
+2024-12-03 23:16:46.927 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:16:46.927 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 23:16:46.941 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 14.4609ms
+2024-12-03 23:16:46.988 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 61.5058ms
+2024-12-03 23:16:47.166 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 23:16:47.383 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 216.4089ms
+2024-12-03 23:17:19.031 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/index.html - null null
+2024-12-03 23:17:19.055 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/index.html - 200 null text/html;charset=utf-8 23.6034ms
+2024-12-03 23:17:19.080 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_vs/browserLink - null null
+2024-12-03 23:17:19.080 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-03 23:17:19.086 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 5.7504ms
+2024-12-03 23:17:19.097 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/_vs/browserLink - 200 null text/javascript; charset=UTF-8 16.9537ms
+2024-12-03 23:17:19.327 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - null null
+2024-12-03 23:17:19.358 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7238/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 30.5218ms

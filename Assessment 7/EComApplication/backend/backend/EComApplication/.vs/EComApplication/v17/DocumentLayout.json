@@ -1,0 +1,383 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\domain\\modeldto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|solutionrelative:domain\\modeldto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\domain\\model\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|solutionrelative:domain\\model\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\ecomapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|solutionrelative:ecomapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\ecomapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|solutionrelative:ecomapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\ecomapplication\\controllers\\razorpaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|solutionrelative:ecomapplication\\controllers\\razorpaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\core\\service\\razorpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|solutionrelative:core\\service\\razorpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\core\\interface\\irazorpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|solutionrelative:core\\interface\\irazorpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\domain\\modeldto\\paymentverificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|solutionrelative:domain\\modeldto\\paymentverificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\core\\app\\cart\\command\\checkoutcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|solutionrelative:core\\app\\cart\\command\\checkoutcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\domain\\modeldto\\checkoutresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|solutionrelative:domain\\modeldto\\checkoutresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\ecomapplication\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|solutionrelative:ecomapplication\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\ecomapplication\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|solutionrelative:ecomapplication\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\ecomapplication\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|solutionrelative:ecomapplication\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\core\\app\\cart\\command\\fakecheckoutcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|solutionrelative:core\\app\\cart\\command\\fakecheckoutcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\domain\\modeldto\\checkoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|solutionrelative:domain\\modeldto\\checkoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\domain\\modeldto\\fakecheckoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2303D383-CB0A-4D5C-8C4D-E2DFF7F9FFBF}|domain\\domain.csproj|solutionrelative:domain\\modeldto\\fakecheckoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\core\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|solutionrelative:core\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\ecomapplication\\controllers\\countrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|solutionrelative:ecomapplication\\controllers\\countrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\core\\service\\invoicegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|solutionrelative:core\\service\\invoicegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\core\\core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|solutionrelative:core\\core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85391FA1-2CE3-4B2A-A15F-9AA46B5B3B69}|infrastructure\\infrastructure.csproj|c:\\users\\karanmandve\\desktop\\karan mandve notes\\assessment 7\\ecomapplication\\backend\\ecomapplication\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85391FA1-2CE3-4B2A-A15F-9AA46B5B3B69}|infrastructure\\infrastructure.csproj|solutionrelative:infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\ModelDto\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "domain\\ModelDto\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\ModelDto\\RegisterDto.cs",
+              "RelativeToolTip": "domain\\ModelDto\\RegisterDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T12:52:43.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\Model\\Users\\User.cs",
+              "RelativeDocumentMoniker": "domain\\Model\\Users\\User.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\Model\\Users\\User.cs",
+              "RelativeToolTip": "domain\\Model\\Users\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T12:52:32.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RazorpayService.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\Service\\RazorpayService.cs",
+              "RelativeDocumentMoniker": "core\\Service\\RazorpayService.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\Service\\RazorpayService.cs",
+              "RelativeToolTip": "core\\Service\\RazorpayService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T05:45:10.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RazorpayController.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Controllers\\RazorpayController.cs",
+              "RelativeDocumentMoniker": "EComApplication\\Controllers\\RazorpayController.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Controllers\\RazorpayController.cs",
+              "RelativeToolTip": "EComApplication\\Controllers\\RazorpayController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T05:57:48.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRazorpayService.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\Interface\\IRazorpayService.cs",
+              "RelativeDocumentMoniker": "core\\Interface\\IRazorpayService.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\Interface\\IRazorpayService.cs",
+              "RelativeToolTip": "core\\Interface\\IRazorpayService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T05:44:25.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PaymentVerificationDto.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\ModelDto\\PaymentVerificationDto.cs",
+              "RelativeDocumentMoniker": "domain\\ModelDto\\PaymentVerificationDto.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\ModelDto\\PaymentVerificationDto.cs",
+              "RelativeToolTip": "domain\\ModelDto\\PaymentVerificationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T05:59:34.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "EComApplication\\appsettings.json",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\appsettings.json",
+              "RelativeToolTip": "EComApplication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-11T05:46:03.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Program.cs",
+              "RelativeDocumentMoniker": "EComApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Program.cs",
+              "RelativeToolTip": "EComApplication\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAADkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T05:52:38.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CheckoutCommand.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\App\\Cart\\Command\\CheckoutCommand.cs",
+              "RelativeDocumentMoniker": "core\\App\\Cart\\Command\\CheckoutCommand.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\App\\Cart\\Command\\CheckoutCommand.cs",
+              "RelativeToolTip": "core\\App\\Cart\\Command\\CheckoutCommand.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAIwCgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T08:26:26.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CheckoutResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\ModelDto\\CheckoutResponseDto.cs",
+              "RelativeDocumentMoniker": "domain\\ModelDto\\CheckoutResponseDto.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\ModelDto\\CheckoutResponseDto.cs",
+              "RelativeToolTip": "domain\\ModelDto\\CheckoutResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T08:58:43.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "EComApplication\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Controllers\\CartController.cs",
+              "RelativeToolTip": "EComApplication\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAgwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T09:01:11.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "EComApplication\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "EComApplication\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T09:04:13.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "EComApplication\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "EComApplication\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T09:04:05.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CheckoutDto.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\ModelDto\\CheckoutDto.cs",
+              "RelativeDocumentMoniker": "domain\\ModelDto\\CheckoutDto.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\ModelDto\\CheckoutDto.cs",
+              "RelativeToolTip": "domain\\ModelDto\\CheckoutDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T08:58:43.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FakeCheckoutCommand.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\App\\Cart\\Command\\FakeCheckoutCommand.cs",
+              "RelativeDocumentMoniker": "core\\App\\Cart\\Command\\FakeCheckoutCommand.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\App\\Cart\\Command\\FakeCheckoutCommand.cs",
+              "RelativeToolTip": "core\\App\\Cart\\Command\\FakeCheckoutCommand.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvw8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T08:57:05.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FakeCheckoutDto.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\ModelDto\\FakeCheckoutDto.cs",
+              "RelativeDocumentMoniker": "domain\\ModelDto\\FakeCheckoutDto.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\domain\\ModelDto\\FakeCheckoutDto.cs",
+              "RelativeToolTip": "domain\\ModelDto\\FakeCheckoutDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T08:59:11.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CountryController.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Controllers\\CountryController.cs",
+              "RelativeDocumentMoniker": "EComApplication\\Controllers\\CountryController.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\EComApplication\\Controllers\\CountryController.cs",
+              "RelativeToolTip": "EComApplication\\Controllers\\CountryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T07:43:02.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "InvoiceGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\Service\\InvoiceGenerator.cs",
+              "RelativeDocumentMoniker": "core\\Service\\InvoiceGenerator.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\Service\\InvoiceGenerator.cs",
+              "RelativeToolTip": "core\\Service\\InvoiceGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T06:50:52.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "core.csproj",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\core.csproj",
+              "RelativeDocumentMoniker": "core\\core.csproj",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\core.csproj",
+              "RelativeToolTip": "core\\core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-11T06:49:43.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "core\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\core\\DependencyInjection.cs",
+              "RelativeToolTip": "core\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T07:44:16.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\karanmandve\\Desktop\\karan mandve notes\\Assessment 7\\EComApplication\\backend\\EComApplication\\infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-10T17:27:55.728Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
