@@ -1,0 +1,4 @@
+Service	Server name to try
+SQL Server (MSSQLSERVER)	localhost
+SQL Server (SQLEXPRESS)	        .\SQLEXPRESS
+SQL Server (MSSQLLOCALDB)	(localdb)\MSSQLLocalDB

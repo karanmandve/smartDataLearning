@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|f:\\karan mandve\\smartdatalearning\\assessment 7\\ecomapplication\\backend\\backend\\ecomapplication\\core\\app\\user\\query\\getallusersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E8CFDE-FAD4-4A8D-AE7A-959F99BD6E1E}|core\\core.csproj|solutionrelative:core\\app\\user\\query\\getallusersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|f:\\karan mandve\\smartdatalearning\\assessment 7\\ecomapplication\\backend\\backend\\ecomapplication\\ecomapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{25CDD59E-FF98-483E-9908-B61587FF6195}|EComApplication\\EComApplication.csproj|solutionrelative:ecomapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -98,8 +102,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetAllUsersQuery.cs",
+              "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\core\\App\\User\\Query\\GetAllUsersQuery.cs",
+              "RelativeDocumentMoniker": "core\\App\\User\\Query\\GetAllUsersQuery.cs",
+              "ToolTip": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\core\\App\\User\\Query\\GetAllUsersQuery.cs",
+              "RelativeToolTip": "core\\App\\User\\Query\\GetAllUsersQuery.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T06:09:11.014Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
@@ -118,7 +136,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "DependencyInjection.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\infrastructure\\DependencyInjection.cs",
               "RelativeDocumentMoniker": "infrastructure\\DependencyInjection.cs",
@@ -127,12 +145,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-23T04:23:30.701Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\infrastructure\\AppDbContext.cs",
               "RelativeDocumentMoniker": "infrastructure\\AppDbContext.cs",
@@ -145,7 +162,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "PaymentVerificationDto.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\domain\\ModelDto\\PaymentVerificationDto.cs",
               "RelativeDocumentMoniker": "domain\\ModelDto\\PaymentVerificationDto.cs",
@@ -158,7 +175,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\EComApplication\\appsettings.json",
               "RelativeDocumentMoniker": "EComApplication\\appsettings.json",
@@ -172,7 +189,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\EComApplication\\Program.cs",
               "RelativeDocumentMoniker": "EComApplication\\Program.cs",
@@ -185,7 +202,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "CountryController.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\EComApplication\\Controllers\\CountryController.cs",
               "RelativeDocumentMoniker": "EComApplication\\Controllers\\CountryController.cs",
@@ -198,7 +215,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "UserController.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\EComApplication\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "EComApplication\\Controllers\\UserController.cs",
@@ -211,7 +228,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "core.csproj",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\core\\core.csproj",
               "RelativeDocumentMoniker": "core\\core.csproj",
@@ -224,7 +241,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "ProductController.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\EComApplication\\Controllers\\ProductController.cs",
               "RelativeDocumentMoniker": "EComApplication\\Controllers\\ProductController.cs",
@@ -237,7 +254,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "RegisterDto.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\domain\\ModelDto\\RegisterDto.cs",
               "RelativeDocumentMoniker": "domain\\ModelDto\\RegisterDto.cs",
@@ -250,7 +267,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "IRazorpayService.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\core\\Interface\\IRazorpayService.cs",
               "RelativeDocumentMoniker": "core\\Interface\\IRazorpayService.cs",
@@ -263,7 +280,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "User.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\domain\\Model\\Users\\User.cs",
               "RelativeDocumentMoniker": "domain\\Model\\Users\\User.cs",
@@ -276,7 +293,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "RazorpayController.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\EComApplication\\Controllers\\RazorpayController.cs",
               "RelativeDocumentMoniker": "EComApplication\\Controllers\\RazorpayController.cs",
@@ -289,7 +306,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "RazorpayService.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\core\\Service\\RazorpayService.cs",
               "RelativeDocumentMoniker": "core\\Service\\RazorpayService.cs",
@@ -302,7 +319,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "CheckoutCommand.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\core\\App\\Cart\\Command\\CheckoutCommand.cs",
               "RelativeDocumentMoniker": "core\\App\\Cart\\Command\\CheckoutCommand.cs",
@@ -315,7 +332,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "CheckoutResponseDto.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\domain\\ModelDto\\CheckoutResponseDto.cs",
               "RelativeDocumentMoniker": "domain\\ModelDto\\CheckoutResponseDto.cs",
@@ -328,7 +345,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "CartController.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\EComApplication\\Controllers\\CartController.cs",
               "RelativeDocumentMoniker": "EComApplication\\Controllers\\CartController.cs",
@@ -341,7 +358,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "OrderController.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\EComApplication\\Controllers\\OrderController.cs",
               "RelativeDocumentMoniker": "EComApplication\\Controllers\\OrderController.cs",
@@ -354,7 +371,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "CheckoutDto.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\domain\\ModelDto\\CheckoutDto.cs",
               "RelativeDocumentMoniker": "domain\\ModelDto\\CheckoutDto.cs",
@@ -367,7 +384,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "FakeCheckoutCommand.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\core\\App\\Cart\\Command\\FakeCheckoutCommand.cs",
               "RelativeDocumentMoniker": "core\\App\\Cart\\Command\\FakeCheckoutCommand.cs",
@@ -380,7 +397,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "FakeCheckoutDto.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\domain\\ModelDto\\FakeCheckoutDto.cs",
               "RelativeDocumentMoniker": "domain\\ModelDto\\FakeCheckoutDto.cs",
@@ -393,7 +410,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "InvoiceGenerator.cs",
               "DocumentMoniker": "F:\\Karan Mandve\\smartDataLearning\\Assessment 7\\EComApplication\\backend\\backend\\EComApplication\\core\\Service\\InvoiceGenerator.cs",
               "RelativeDocumentMoniker": "core\\Service\\InvoiceGenerator.cs",
